@@ -48,4 +48,9 @@ public class LogIn : MonoBehaviour
     {
         SceneManager.LoadSceneAsync("CombatScene");
     }
+
+    public void GoToMole()
+    {
+        SceneManager.LoadScene("Mole");
+    }
 }
